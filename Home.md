@@ -5,5 +5,8 @@ Karolin Hofmann   [@IJollyGoodDayI](http://www.twitter.com/ijollygooddayi)<br/>
 * Characters
 * Animation
 * Game Design Document
+
 Laura Greve       [@wohkey](http://www.twitter.com/wohkey)<br/>
+
+
 Ronja Böhringer   [@axoila](http://www.twitter.com/axoila)<br/>
