@@ -1,5 +1,6 @@
 ## City
 The city is in the middle of the map. There will be some larger buildings as well as real streets. 5 NPCs live here.
+![](https://s11.postimg.org/ga7t6epv7/Unbenannt.png)
 
 ## Peter's Shack
 Our beloved NPC known from our first squad game jam has a shack on this island. Somewhere this grubby little plague doctor has to store all his belongings. Peter's shack is in the northeast of the island. He will explain the game to the player as well as send them on their way to stop all this. You might be able to trade with Peter, if you got things that really interest him.
