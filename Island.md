@@ -1,0 +1,17 @@
+## City
+The city is in the middle of the map. There will be some larger buildings as well as real streets. 5 NPCs live here.
+
+## Peter's Shack
+Our beloved NPC known from our first squad game jam has a shack on this island. Somewhere this grubby little plague doctor has to store all his belongings. Peter's shack is in the northeast of the island. He will explain the game to the player as well as send them on their way to stop all this. You might be able to trade with Peter, if you got things that really interest him.
+
+## Tiny Village
+The tiny village lies in the south-east of the map. Two NPCs live there.
+
+## The Loner
+In the north-west. Probably doesn't want to let you pass.
+
+## The Loners Long Lost Lively Little Lass
+It's in the south-west. One NPC lives here. 
+
+## The Passage
+You have to go through a passage to enter the respectable arena of whatever boss you are gonna fight now. The passage lies to the north.
