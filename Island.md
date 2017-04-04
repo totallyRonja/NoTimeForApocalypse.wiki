@@ -13,5 +13,8 @@ In the north-west. Probably doesn't want to let you pass.
 ## The Loners Long Lost Lively Little Lass
 It's in the south-west. One NPC lives here. 
 
+## The Wilds
+Exploring be happening here. Which is everywhere that isn't a place. Lots of grass. Maybe a few stones. Also this really weird and icky substance on the ground. Who peed here?
+
 ## The Passage
 You have to go through a passage to enter the respectable arena of whatever boss you are gonna fight now. The passage lies to the north.
