@@ -1,5 +1,5 @@
 ## Pestilence
-Pestilence is a stationary boss which is just this huge glob of patched together corpses, probably of horse origin. At certain life points (75-50-25%?) they will throw up this maggot which will attack the player. If the maggot is killed they will spawn 2 new maggots, etc. Let's see how many we can do without being too frustrating.
+Pestilence is a stationary boss which is just this huge glob of patched together corpses, probably of horse origin. At certain life points (75-50-25%?) they will throw up this maggot which will attack the player. If the maggot is killed they will divide into 2 new maggots, etc. Let's see how many we can do without being too frustrating.
 ## War
 War's arena is a huge amphitheatre. They like to show off and play their strength and might be a bit of a dudebro. War summons flaming horse heads that follow the player to damage them. War is not stationary and will move around. Their left arm is a sword. Haha, War is a leftie.
 ## Famine
