@@ -1,4 +1,4 @@
-![](https://lh3.googleusercontent.com/SMc8YVrFW2tgPOfCve8EthPpIQNbhuC9z9sAV1gLpzLpCbGhd9ecyIhZf4zQ-11CdspYMinl0rE7gyw=w1920-h1094-rw)
+![](https://s1.postimg.org/6jlx3f4jz/Island_Map_01.png)
 Please edit as we go with the game.
 
 ## City
@@ -9,7 +9,7 @@ The city is in the middle of the map. There will be some larger buildings as wel
 Our beloved NPC known from our first squad game jam has a shack on this island. Somewhere this grubby little plague doctor has to store all his belongings. Peter's shack is in the south of the island. He will explain the game to the player as well as send them on their way to stop all this. You might be able to trade with Peter, if you got things that really interest him.
 
 ## Tiny Village
-![](https://lh3.googleusercontent.com/N53vj56dTAsX6SxV6_bOpkMxKBSpNJZkFuWcBTvzLVtFUVzWjU3maZunn5u7UyTKdarwXvT5fqFoMu0=w1920-h1094-rw)
+![](https://s1.postimg.org/i7fyxytov/Asset_Previews.png)
 The tiny village lies in the north-west of the map. Two NPCs live there.
 
 ## The Loner
