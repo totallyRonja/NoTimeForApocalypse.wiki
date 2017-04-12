@@ -2,7 +2,7 @@
 * [Home][home]
 * [Bossfights][bossfights]
 * [People]
-** [Player character][pc]
+* * [Player character][pc]
 ** [NPCs][npc]
 
 [home]: https://github.com/myproject/wiki/
