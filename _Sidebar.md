@@ -1,7 +1,7 @@
 # My menu
 * [Home][home]
 * [Bossfights][bossfights]
-* [People]#[people]
+* [People]
 ** [Player character][pc]
 ** [NPCs][npc]
 
