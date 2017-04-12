@@ -9,3 +9,4 @@ Famine is a stationary boss and their arena becomes a huge scale (one side might
 ![](https://s14.postimg.org/e37278ayp/Famine.png)
 ## Death
 Death's arena is a huge horse skeleton in which's ribcage the player has to move around in. Death spawns clouds of black gas(?) that will stun or slow down the player. They have a kickass scythe and will probably end your life. Death is not stationary.
+![](https://s18.postimg.org/7agvgn0yx/Death_-_Might_be_white_if_the_stage_is_very_dark.png)
