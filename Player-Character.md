@@ -5,5 +5,11 @@ Motions include:
 * Slashing attack
 * Dash
 
-You are autotargeting
-You can still attack while running or being stuck.
+
+* You are autotargeting
+* You can still attack while running or being stuck.
+* They have 7 health points
+
+## Upgrades
+
+There will be upgrades
