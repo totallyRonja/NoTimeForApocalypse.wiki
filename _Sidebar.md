@@ -1,6 +1,6 @@
 # My menu
 * [Home][home]
-* [Island] [island]
+* [Island][island]
 * [Bossfights][bossfights]
 * [People]
     * [Player character][pc]
