@@ -3,7 +3,7 @@
 * [Bossfights][bossfights]
 * [People]
 * * [Player character][pc]
-** [NPCs][npc]
+* * [NPCs][npc]
 
 [home]: https://github.com/myproject/wiki/
 [bossfights]: https://github.com/myproject/wiki/Bossfights
