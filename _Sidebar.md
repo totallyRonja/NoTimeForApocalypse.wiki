@@ -1,8 +1,8 @@
 # My menu
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [Bossfights][bossfights]
+* [Society][people]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[home]: https://github.com/myproject/wiki/
+[bossfights]: https://github.com/myproject/wiki/Bossfights
+[people]: https://github.com/myproject/wiki/Island---Add-NPC-descriptions
