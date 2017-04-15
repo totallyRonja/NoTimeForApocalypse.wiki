@@ -20,8 +20,10 @@ It's in the north. One NPC lives here. They are stubborn and block the pathway.
 
 ## The Wilds
 ![](https://68.media.tumblr.com/8fd9ee1c0e6416a3d78eca5a9b25f155/tumblr_ooepxd00az1r0nfwto2_1280.png)
+
 Exploring be happening here. Which is everywhere that isn't a place. Lots of grass. Maybe a few stones. Also this really weird and icky substance on the ground. Who peed here?
 
 ## The Passage
 ![](https://68.media.tumblr.com/79bac47288ba06a0fef2ef4b13ed29ae/tumblr_ooepxd00az1r0nfwto3_500.png)
+
 You have to go through a passage to enter the respectable arena of whatever boss you are gonna fight now. The passage lies to the north.
