@@ -1,6 +1,7 @@
 ## Pestilence
-Pestilence is a stationary boss which is just this huge glob of patched together corpses, probably of horse origin. At certain life points (75-50-25%?) they will throw up this maggot which will attack the player. If the maggot is killed they will divide into 2 new maggots, etc. Let's see how many we can do without being too frustrating.
-
+Pestilence is a stationary boss which is just this huge glob of patched together corpses, probably of horse origin. They have 6 phases including 100% health and death. At certain health points they will throw up a tumor which will attack the player by following them. If the tumor is killed they will divide into 2 new tumors. How many times the tumors can split depends on the phase.
+The arena is a toxic swamp with bones and dead trees, etc. Mudpuddles will spawn randomly that will slow the player down.
+![](https://s1.postimg.org/8eqj552rj/received_10210380808731339.gif)
 ## War
 War's arena is a huge amphitheatre. They like to show off and play their strength and might be a bit of a dudebro. War summons flaming horse heads that follow the player to damage them. War is not stationary and will move around. Their left arm is a sword. Haha, War is a leftie.
 ![](https://s14.postimg.org/5m7jwb69t/War.png)
