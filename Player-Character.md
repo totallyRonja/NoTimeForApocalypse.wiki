@@ -3,7 +3,6 @@ Android robot person.
 Motions include:
 * Walking in 8 directions (cross-like and diagonals)
 * Slashing attack
-* Dash
 
 
 * You are autotargeting
@@ -12,4 +11,4 @@ Motions include:
 
 ## Upgrades
 
-There will be upgrades
+* Dash
