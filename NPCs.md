@@ -21,9 +21,11 @@
 ## The Cow Farmer
 * cow is called Emma
 * cow is super important to them
-* makes OZ references (especially "Nick Chopper The Tin Woodman")
+* makes OZ references (especially "Nick Chopper The Tin Woodman")* 
+* down-to-earth and rustic
 ## The Flower Person
 * optimistic I guess?
+* eccentric but not snooty like fashionista. Like a !! kind of eccentric.
 ## The Technician
 * nerd
 * finds player very interresting
