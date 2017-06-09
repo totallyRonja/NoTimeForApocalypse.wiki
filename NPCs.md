@@ -2,6 +2,7 @@
 * seems to know everything
 * isn't really interrested in world
 * mainly only interrested in own good
+* somewhat "noble" speech patterns
 ## The Mail Carrier
 * birds never available?
 * most important thing to them is that people recieve letters
