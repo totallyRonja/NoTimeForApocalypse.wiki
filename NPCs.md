@@ -1,5 +1,6 @@
 ## Peter the Plague Doctor
 * seems to know everything
+* calls you friend all of the time
 * isn't really interrested in world
 * mainly only interrested in own good
 * somewhat "noble" speech patterns
