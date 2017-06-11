@@ -8,6 +8,7 @@
 * birds never available?
 * most important thing to them is that people recieve letters
 ## The Mother
+* called Miss Junebug
 * their child is small
 * their child is very important to them
 ## The Teacher
