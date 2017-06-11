@@ -5,6 +5,7 @@
 * mainly only interrested in own good
 * somewhat "noble" speech patterns
 ## The Mail Carrier
+* it's deliberately unclear where the letters come from
 * birds never available?
 * most important thing to them is that people recieve letters
 ## The Mother
