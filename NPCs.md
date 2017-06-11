@@ -12,6 +12,7 @@
 * called Miss Junebug
 * their child is small
 * their child is very important to them
+* believe in powers that don't exist
 ## The Teacher
 * doesn't really have any students
 * mother of fashionista
