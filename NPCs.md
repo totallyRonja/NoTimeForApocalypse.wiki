@@ -17,6 +17,7 @@
 * doesn't really have any students
 * mother of fashionista
 * wants everyone to learn
+* plain correct language, no slang
 ## The Fashionista
 * child of teacher
 * rebel phase
