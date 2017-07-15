@@ -8,6 +8,7 @@
 * it's deliberately unclear where the letters come from
 * birds never available?
 * most important thing to them is that people recieve letters
+* refers to letters mainly as "mail"
 ## The Mother
 * called Miss Junebug
 * their child is small
