@@ -37,6 +37,8 @@
 * finds player very interresting
 * gets easily immersed into own work
 * can often heal player (mostly after doing his quest)
+* brutally honest
+* main motivation is knowledge and preservation of it
 ## The Waiter
 * likes making cake
 * often salty I guess
